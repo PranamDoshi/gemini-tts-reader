@@ -1,0 +1,5 @@
+{
+  "name": "Gemini TTS Reader",
+  "description": "Convert articles and PDFs into natural-sounding speech using Gemini 2.5 Flash TTS.",
+  "requestFramePermissions": []
+}
